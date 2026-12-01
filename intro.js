@@ -1,3 +1,3 @@
-console.log("Orjinweke Clement");
-console.log("19 years");
-console.log("Python Programming language");
+console.log("My name is Orjinweke Clement");
+console.log("I am 19 years old");
+console.log("My best programming language is Python");
